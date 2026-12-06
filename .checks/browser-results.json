@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "login failure and successful demo login; API-backed dashboard and local ledger disclosure",
+    "policy-scoped case list, search, empty state, reset, sort and protected filter",
+    "case workspace, keyboard tabs, capture dialog Escape and focus restoration",
+    "reading preferences: high contrast, dark mode, text scaling and keyboard dismissal",
+    "mobile login/navigation Escape, responsive case cards and workspace at 390px and 320px"
+  ],
+  "errors": []
+}
